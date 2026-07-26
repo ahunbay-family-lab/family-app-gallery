@@ -5,7 +5,8 @@
   },
   "builders": [
     { "id": "kid1", "name": "Alex", "color": "#F2C94C" },
-    { "id": "kid2", "name": "Sam", "color": "#5FB0B7" }
+    { "id": "kid2", "name": "Sam", "color": "#5FB0B7" },
+    { "id": "kid3", "name": "Fatimah", "color": "#E27D9A" }
   ],
   "projects": [
     {
@@ -27,6 +28,15 @@
       "url": "https://your-second-project.vercel.app",
       "repo": "https://github.com/yourname/project-two",
       "entry": "02"
+    },
+    {
+      "name": "Fatimah Cat World",
+      "description": "A playful world all about cats.",
+      "builder": "kid3",
+      "status": "live",
+      "stack": ["React", "Vercel"],
+      "url": "https://fatimah-cat-world.vercel.app/",
+      "entry": "03"
     }
   ]
 }
