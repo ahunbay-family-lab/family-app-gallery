@@ -4,18 +4,17 @@
     "subtitle": "A running record of what we've shipped."
   },
   "builders": [
-    { "id": "kid1", "name": "Alex", "color": "#F2C94C" },
-    { "id": "kid2", "name": "Sam", "color": "#5FB0B7" }
+    { "id": "kid1", "name": "Ibrahim Muhammad", "color": "#F2C94C" },
+    { "id": "kid2", "name": "Fatimah Muhammad", "color": "#5FB0B7" }
   ],
   "projects": [
     {
-      "name": "Project One",
-      "description": "One line on what it does and why it's cool.",
-      "builder": "kid1",
+      "name": "Fatimah Cat World",
+      "description": "A playful world all about cats.",
+      "builder": "kid2",
       "status": "live",
       "stack": ["React", "Vercel"],
-      "url": "https://your-first-project.vercel.app",
-      "repo": "https://github.com/yourname/project-one",
+      "url": "https://fatimah-cat-world.vercel.app/",
       "entry": "01"
     },
     {
