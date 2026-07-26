@@ -10,7 +10,7 @@
   "projects": [
     {
       "name": "Fatimah Cat World",
-      "description": "A playful world all about cats.",
+      "description": "A playful world about cats.",
       "builder": "kid2",
       "status": "live",
       "stack": ["React", "Vercel"],
