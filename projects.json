@@ -1,0 +1,32 @@
+{
+  "site": {
+    "title": "The Build Log",
+    "subtitle": "A running record of what we've shipped."
+  },
+  "builders": [
+    { "id": "kid1", "name": "Alex", "color": "#F2C94C" },
+    { "id": "kid2", "name": "Sam", "color": "#5FB0B7" }
+  ],
+  "projects": [
+    {
+      "name": "Project One",
+      "description": "One line on what it does and why it's cool.",
+      "builder": "kid1",
+      "status": "live",
+      "stack": ["React", "Vercel"],
+      "url": "https://your-first-project.vercel.app",
+      "repo": "https://github.com/yourname/project-one",
+      "entry": "01"
+    },
+    {
+      "name": "Project Two",
+      "description": "One line on what it does and why it's cool.",
+      "builder": "kid2",
+      "status": "in-progress",
+      "stack": ["Next.js", "Vercel"],
+      "url": "https://your-second-project.vercel.app",
+      "repo": "https://github.com/yourname/project-two",
+      "entry": "02"
+    }
+  ]
+}

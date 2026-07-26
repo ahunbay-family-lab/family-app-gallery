@@ -1,0 +1,13 @@
+{
+  "name": "family-build-log",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A single-page hub linking out to the family's deployed Vercel projects.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
