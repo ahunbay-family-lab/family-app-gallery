@@ -1,42 +1,22 @@
 {
   "site": {
-    "title": "The Build Log",
-    "subtitle": "A running record of what we've shipped."
+    "title": "The Muhammad Kids' App Lab",
+    "subtitle": "Cool apps built by Ibrahim, Fatimah & Yusuf 🚀"
   },
   "builders": [
-    { "id": "kid1", "name": "Alex", "color": "#F2C94C" },
-    { "id": "kid2", "name": "Sam", "color": "#5FB0B7" },
-    { "id": "kid3", "name": "Fatimah", "color": "#E27D9A" }
+    { "id": "ibrahim", "name": "Ibrahim Muhammad", "color": "#4C8DF2", "emoji": "🚀" },
+    { "id": "fatimah", "name": "Fatimah Muhammad", "color": "#EF6FA6", "emoji": "🐱" },
+    { "id": "yusuf",   "name": "Yusuf Muhammad",   "color": "#3FB984", "emoji": "⚽" }
   ],
   "projects": [
     {
-      "name": "Project One",
-      "description": "One line on what it does and why it's cool.",
-      "builder": "kid1",
-      "status": "live",
-      "stack": ["React", "Vercel"],
-      "url": "https://your-first-project.vercel.app",
-      "repo": "https://github.com/yourname/project-one",
-      "entry": "01"
-    },
-    {
-      "name": "Project Two",
-      "description": "One line on what it does and why it's cool.",
-      "builder": "kid2",
-      "status": "in-progress",
-      "stack": ["Next.js", "Vercel"],
-      "url": "https://your-second-project.vercel.app",
-      "repo": "https://github.com/yourname/project-two",
-      "entry": "02"
-    },
-    {
-      "name": "Fatimah Cat World",
-      "description": "A playful world all about cats.",
-      "builder": "kid3",
+      "name": "Fatimah's Cat World",
+      "description": "A playful world all about cats. Come meet the kitties!",
+      "builder": "fatimah",
       "status": "live",
       "stack": ["React", "Vercel"],
       "url": "https://fatimah-cat-world.vercel.app/",
-      "entry": "03"
+      "entry": "01"
     }
   ]
 }
